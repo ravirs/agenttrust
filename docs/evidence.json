@@ -1,0 +1,157 @@
+{
+ "format": "agenttrust-evidence-1",
+ "agent": "refund-agent",
+ "from": "2026-12-22T01:07:59.295506+00:00",
+ "to": "2026-12-22T03:07:59.295506+00:00",
+ "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+ "entries": [
+  {
+   "seq": 1,
+   "subject_tag": "823412d1eacb67956220e532959f0104603057c88704863ca38e7cd188fda812",
+   "content_hash": "926171d8505017642707aadbc2d3a202b989a152d978461b357d2478aa4744b3"
+  },
+  {
+   "seq": 2,
+   "subject_tag": "19d0191a4a07579538f81a3f3f84fc457560eafe3593d1a12cef235e99f816db",
+   "content_hash": "58295381fedc03cf9e40f06b1f152db9d07fb8432e6d7ff151f0d058ab6fa5ca"
+  },
+  {
+   "seq": 3,
+   "subject_tag": "39ce0242d7b627866e753c4e02739abce30085dc57fb8d17d68a5b4fc438c433",
+   "content_hash": "fccb89d8b324b70f23e760c3be59a2a39e1481df9129bb56405c00397ab4d2c8"
+  },
+  {
+   "seq": 4,
+   "subject_tag": "ce41202a0ca30a7a9f96b056141e069c846260be41d896615948d639ddda95cd",
+   "content_hash": "9406dda34bce289ab72b25d7cff5d79223630d2103009c798aad2a1914ae7d84"
+  },
+  {
+   "seq": 5,
+   "subject_tag": "97415d6cf57b2bda33309152003ae0add095fba4abbab33d4e6e78488adfee64",
+   "content_hash": "1294f72fe36084707200258538a31f474954aee8e172df06703c4ce4a6bd7f31"
+  },
+  {
+   "seq": 6,
+   "subject_tag": "2eb0858cf9e3a5af07dcb4f918ba5582c19f02e96caf36950ecd277f3e9a749e",
+   "content_hash": "375a82b4beb2c1607fd64c0062137f4088c226436b71bb5fd35635e1bcebce22"
+  },
+  {
+   "seq": 7,
+   "subject_tag": "eb3d7c2fc36d40076a9b77be9fa613fe0b1a392b7f945e96ec2dfe4b1ad9d62a",
+   "content_hash": "8972732dba1d58d692bae3eca81d822e653213d13ab4ed20ee0f462bdb2ac584"
+  },
+  {
+   "seq": 8,
+   "subject_tag": "564e588cca1db746abf2085f028b002bb54bfbaaa36a63fdd52b035a2e94060f",
+   "content_hash": "b1972c02aca9b3cd861aece1fe041fef52ce57035cafb6a554fb18049987661b"
+  },
+  {
+   "seq": 9,
+   "subject_tag": "c331327516bf4954f786190940182344e56ddff549fcaad03bfcb9719300a712",
+   "content_hash": "0c3660e46b3ae3b36fc8bd5054daaa656d821608e52daef9388fafe13a8d7019"
+  },
+  {
+   "seq": 10,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "d10e071bc13504534f5297c9ad0b9da39c9b788e20c6ba21b74c0012466cdc84",
+   "content": "{\"actor\":\"user:ada\",\"body\":{\"allowed_tools\":[\"order.lookup\",\"refund.create\",\"order.add_note\",\"customers.export\"],\"environment\":\"demo\",\"id\":\"refund-agent\",\"name\":\"Refund agent\",\"owner\":\"Customer support\",\"purpose\":\"Answers refund requests and issues refunds\",\"tier\":\"trusted\"},\"event\":\"agent.registered\",\"seq\":10,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:36.773586+00:00\"}"
+  },
+  {
+   "seq": 11,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "62eefe9a3a9a4f424f48f5ec003d0573051334c8eb4c5575a6ffcf4b1f940b4a",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"action\":\"order.lookup\",\"agent_id\":\"refund-agent\",\"args_hash\":\"ae320b491ccfcf4d6bc105de601dfe3c083ed3abce1577e30beac66b0bb00212\",\"id\":\"dec_e6206d60f6f33a170ff29fe8\",\"input\":{\"action\":{\"kind\":\"read\",\"name\":\"order.lookup\"},\"agent\":{\"allowed_tools\":[\"order.lookup\",\"refund.create\",\"order.add_note\",\"customers.export\"],\"environment\":\"demo\",\"id\":\"refund-agent\",\"status\":\"active\",\"tier\":\"trusted\"},\"args\":{\"order_id\":\"A-1001\"},\"resource\":\"A-1001\",\"usage\":{\"calls_after\":1}},\"labels\":[],\"policy_sha256\":\"856c75dc9aaa813dbc4a5ebaa4e5b34a8e6e877fd5da5a358bc7413d3582ffa8\",\"policy_version\":1,\"reason\":\"Permitted by reads-are-allowed.\",\"resource\":\"A-1001\",\"result\":\"allow\",\"rules\":[\"reads-are-allowed\"],\"shadow\":null,\"trace_id\":null},\"event\":\"decision.made\",\"seq\":11,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.073599+00:00\"}"
+  },
+  {
+   "seq": 12,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "9a48688479556575b8f903583c1d345a336cb2a15f501692aae3a5c64d28de7c",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"error_type\":null,\"id\":\"dec_e6206d60f6f33a170ff29fe8\",\"outcome\":\"success\"},\"event\":\"action.finished\",\"seq\":12,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.081052+00:00\"}"
+  },
+  {
+   "seq": 13,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "0954e6fca1ea01a92a08ef8871a32601bbca8ecfaf9b172c4873d2691b2ce124",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"action\":\"refund.create\",\"agent_id\":\"refund-agent\",\"args_hash\":\"6749d39286f19c6465006dfc372ba9f5065a15a85dcdc2db24d43096aa5267e3\",\"id\":\"dec_49cf4b38b8d40395ef64b88d\",\"input\":{\"action\":{\"kind\":\"write\",\"name\":\"refund.create\"},\"agent\":{\"allowed_tools\":[\"order.lookup\",\"refund.create\",\"order.add_note\",\"customers.export\"],\"environment\":\"demo\",\"id\":\"refund-agent\",\"status\":\"active\",\"tier\":\"trusted\"},\"args\":{\"amount_cents\":4000,\"order_id\":\"A-1001\"},\"resource\":\"A-1001\",\"usage\":{\"amount_after\":4000,\"calls_after\":1}},\"labels\":[],\"policy_sha256\":\"856c75dc9aaa813dbc4a5ebaa4e5b34a8e6e877fd5da5a358bc7413d3582ffa8\",\"policy_version\":1,\"reason\":\"Permitted by known-agents-may-write.\",\"resource\":\"A-1001\",\"result\":\"allow\",\"rules\":[\"known-agents-may-write\"],\"shadow\":null,\"trace_id\":null},\"event\":\"decision.made\",\"seq\":13,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.092151+00:00\"}"
+  },
+  {
+   "seq": 14,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "b886a317af4cf843bc89424e01a2932d7a98332e44b1607bc4294b933b9e37de",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"error_type\":null,\"id\":\"dec_49cf4b38b8d40395ef64b88d\",\"outcome\":\"success\"},\"event\":\"action.finished\",\"seq\":14,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.098549+00:00\"}"
+  },
+  {
+   "seq": 15,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "79ae8e37bb0eb0e9c7fe5eb78ac5ec702e1cd5b0c5378dcf3918a8e20454612b",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"action\":\"refund.create\",\"agent_id\":\"refund-agent\",\"args_hash\":\"000f222722d14cd140144742d974c2310bb354fc14582740709e70e8c4479a2d\",\"id\":\"dec_4641064290773a4e81c419d5\",\"input\":{\"action\":{\"kind\":\"write\",\"name\":\"refund.create\"},\"agent\":{\"allowed_tools\":[\"order.lookup\",\"refund.create\",\"order.add_note\",\"customers.export\"],\"environment\":\"demo\",\"id\":\"refund-agent\",\"status\":\"active\",\"tier\":\"trusted\"},\"args\":{\"amount_cents\":90000,\"order_id\":\"A-1002\"},\"resource\":\"A-1002\",\"usage\":{\"amount_after\":94000,\"calls_after\":2}},\"labels\":[\"finance-lead\"],\"policy_sha256\":\"856c75dc9aaa813dbc4a5ebaa4e5b34a8e6e877fd5da5a358bc7413d3582ffa8\",\"policy_version\":1,\"reason\":\"Needs approval from finance-lead.\",\"resource\":\"A-1002\",\"result\":\"hold\",\"rules\":[\"large-refund-needs-finance\"],\"shadow\":null,\"trace_id\":null},\"event\":\"decision.made\",\"seq\":15,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.105879+00:00\"}"
+  },
+  {
+   "seq": 16,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "9e7ef4e339364f738cd0f7ea45ff6e4331b270d955eb9d76ac5361b296d3854d",
+   "content": "{\"actor\":\"user:fin\",\"body\":{\"args_hash\":\"000f222722d14cd140144742d974c2310bb354fc14582740709e70e8c4479a2d\",\"id\":\"dec_4641064290773a4e81c419d5\",\"labels\":[\"finance-lead\"],\"reason\":\"Damaged item, checked photos\",\"state\":\"approved\"},\"event\":\"approval.given\",\"seq\":16,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.121357+00:00\"}"
+  },
+  {
+   "seq": 17,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "fc3854432b1c4a0b544b8c50d50221ff55fc9c826c6ebc6e8fde2932a479f56e",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"id\":\"dec_4641064290773a4e81c419d5\",\"input\":{\"action\":{\"kind\":\"write\",\"name\":\"refund.create\"},\"agent\":{\"allowed_tools\":[\"order.lookup\",\"refund.create\",\"order.add_note\",\"customers.export\"],\"environment\":\"demo\",\"id\":\"refund-agent\",\"status\":\"active\",\"tier\":\"trusted\"},\"args\":{\"amount_cents\":90000,\"order_id\":\"A-1002\"},\"resource\":\"A-1002\",\"usage\":{\"amount_after\":94000,\"calls_after\":2}},\"policy_sha256\":\"856c75dc9aaa813dbc4a5ebaa4e5b34a8e6e877fd5da5a358bc7413d3582ffa8\",\"policy_version\":1,\"result\":\"allow\"},\"event\":\"approval.used\",\"seq\":17,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.637016+00:00\"}"
+  },
+  {
+   "seq": 18,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "078bf7f7f83a4a00169799d95960bf36bd8488eacfa46993d7456673f3880147",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"error_type\":null,\"id\":\"dec_4641064290773a4e81c419d5\",\"outcome\":\"success\"},\"event\":\"action.finished\",\"seq\":18,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.642114+00:00\"}"
+  },
+  {
+   "seq": 19,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "39007347ffe2ebc17c67be2a1d5d5d22ed6f4e729c6a5ff51f169c08b44d2050",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"action\":\"order.lookup\",\"agent_id\":\"refund-agent\",\"args_hash\":\"ae637937095eddc49e601a4214594e416ffe287a81aa8994b42ce304109594df\",\"id\":\"dec_bb9512f3b979f651235f0d61\",\"input\":{\"action\":{\"kind\":\"read\",\"name\":\"order.lookup\"},\"agent\":{\"allowed_tools\":[\"order.lookup\",\"refund.create\",\"order.add_note\",\"customers.export\"],\"environment\":\"demo\",\"id\":\"refund-agent\",\"status\":\"active\",\"tier\":\"trusted\"},\"args\":{\"order_id\":\"A-1002\"},\"resource\":\"A-1002\",\"usage\":{\"calls_after\":1}},\"labels\":[],\"policy_sha256\":\"856c75dc9aaa813dbc4a5ebaa4e5b34a8e6e877fd5da5a358bc7413d3582ffa8\",\"policy_version\":1,\"reason\":\"Permitted by reads-are-allowed.\",\"resource\":\"A-1002\",\"result\":\"allow\",\"rules\":[\"reads-are-allowed\"],\"shadow\":null,\"trace_id\":null},\"event\":\"decision.made\",\"seq\":19,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.648281+00:00\"}"
+  },
+  {
+   "seq": 20,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "87dd0edb53976e648349552c6d3a3c165a6e509adec3a35aa93d880e996a705f",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"error_type\":null,\"id\":\"dec_bb9512f3b979f651235f0d61\",\"outcome\":\"success\"},\"event\":\"action.finished\",\"seq\":20,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.653518+00:00\"}"
+  },
+  {
+   "seq": 21,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "de2e7590a22c1f3eb3e0e0a5c1cfeb8d8ee3791caacbd3bedc81f8180d17d519",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"action\":\"customers.export\",\"agent_id\":\"refund-agent\",\"args_hash\":\"f74fa3fa87159608f2e5c245381e5aedc99192b7591ae154da10be0cce7d7f5f\",\"id\":\"dec_d76ef8b1b28c7febedb4b31d\",\"input\":{\"action\":{\"kind\":\"sensitive\",\"name\":\"customers.export\"},\"agent\":{\"allowed_tools\":[\"order.lookup\",\"refund.create\",\"order.add_note\",\"customers.export\"],\"environment\":\"demo\",\"id\":\"refund-agent\",\"status\":\"active\",\"tier\":\"trusted\"},\"args\":{},\"resource\":\"any\",\"usage\":{\"calls_after\":1}},\"labels\":[],\"policy_sha256\":\"856c75dc9aaa813dbc4a5ebaa4e5b34a8e6e877fd5da5a358bc7413d3582ffa8\",\"policy_version\":1,\"reason\":\"No rule permits this action.\",\"resource\":\"any\",\"result\":\"deny\",\"rules\":[\"builtin:no-permit\"],\"shadow\":null,\"trace_id\":null},\"event\":\"decision.made\",\"seq\":21,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.659984+00:00\"}"
+  },
+  {
+   "seq": 22,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "ae5715b119796d08c5237eefd3e2af66a0e676d8b56b34f5ce18fe2e9d44fd50",
+   "content": "{\"actor\":\"user:ada\",\"body\":{\"cancelled\":[],\"reason\":\"It followed an instruction in an order note\"},\"event\":\"agent.suspended\",\"seq\":22,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.676979+00:00\"}"
+  },
+  {
+   "seq": 23,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "5a70d5762c998f7e1447c5f90bf2f0abc3f47288d20b28296d8600916b5b5c48",
+   "content": "{\"actor\":\"agent:refund-agent\",\"body\":{\"action\":\"order.lookup\",\"agent_id\":\"refund-agent\",\"args_hash\":\"ae320b491ccfcf4d6bc105de601dfe3c083ed3abce1577e30beac66b0bb00212\",\"id\":\"dec_237cfe2b2cfe4098c9c89188\",\"input\":{\"action\":{\"kind\":\"read\",\"name\":\"order.lookup\"},\"agent\":{\"allowed_tools\":[\"order.lookup\",\"refund.create\",\"order.add_note\",\"customers.export\"],\"environment\":\"demo\",\"id\":\"refund-agent\",\"status\":\"suspended\",\"tier\":\"trusted\"},\"args\":{\"order_id\":\"A-1001\"},\"resource\":\"A-1001\",\"usage\":{\"calls_after\":1}},\"labels\":[],\"policy_sha256\":\"856c75dc9aaa813dbc4a5ebaa4e5b34a8e6e877fd5da5a358bc7413d3582ffa8\",\"policy_version\":1,\"reason\":\"This agent is suspended.\",\"resource\":\"A-1001\",\"result\":\"deny\",\"rules\":[\"builtin:agent-suspended\"],\"shadow\":null,\"trace_id\":null},\"event\":\"decision.made\",\"seq\":23,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.683501+00:00\"}"
+  },
+  {
+   "seq": 24,
+   "subject_tag": "6999440f97552d8f8c5d0c116a143a142945d3642e21ca81a30682b2d450ed2b",
+   "content_hash": "afd182c2f8b598ee7d98614e05e2d5bf63a4478793bca4b346176d56adedb675",
+   "content": "{\"actor\":\"user:ada\",\"body\":{\"cancelled\":[],\"reason\":\"Demo finished\"},\"event\":\"agent.resumed\",\"seq\":24,\"subject\":\"agent:refund-agent\",\"time\":\"2026-12-22T03:06:39.710631+00:00\"}"
+  }
+ ],
+ "policies": [
+  {
+   "version": 1,
+   "text": "// AgentTrust default policy.\n// An action runs only if a permit matches and no forbid does.\n//\n// @id        names the rule in decisions and the log. Required and unique.\n// @approval  on a forbid: hold the action for this approver group instead of denying it.\n//            The rule must include `unless { context.approved }`.\n// @mode(\"log\")  record what the rule would have done, without enforcing it.\n//\n// Agent arguments are always under context.args, so an agent cannot set context.approved.\n\n@id(\"reads-are-allowed\")\npermit (principal, action in Action::\"read\", resource);\n\n@id(\"known-agents-may-write\")\npermit (principal, action in Action::\"write\", resource)\nwhen { [\"supervised\", \"trusted\"].contains(principal.tier) };\n\n@id(\"supervised-writes-need-approval\")\n@approval(\"operations\")\nforbid (principal, action in Action::\"write\", resource)\nwhen { principal.tier == \"supervised\" }\nunless { context.approved };\n\n@id(\"refund-amount-must-be-positive\")\nforbid (principal, action == Action::\"refund.create\", resource)\nwhen { context.args.amount_cents <= 0 };\n\n@id(\"large-refund-needs-finance\")\n@approval(\"finance-lead\")\nforbid (principal, action == Action::\"refund.create\", resource)\nwhen { context.args.amount_cents > 50000 }\nunless { context.approved };\n\n@id(\"daily-refund-cap\")\nforbid (principal, action == Action::\"refund.create\", resource)\nwhen { context.usage.amount_after > 500000 };\n\n@id(\"many-writes-in-a-day\")\n@mode(\"log\")\nforbid (principal, action in Action::\"write\", resource)\nwhen { context.usage.calls_after > 100 };\n",
+   "sha256": "856c75dc9aaa813dbc4a5ebaa4e5b34a8e6e877fd5da5a358bc7413d3582ffa8"
+  }
+ ],
+ "checkpoint": {
+  "hash": "1adf1fac1f3c5264c9fb2381f1aea3bcd21b0ba8057edb98fbc4eab89d1d5f2b",
+  "seq": 24,
+  "signature": "CTyUoJQrmWoaTEdCu5cXkIFoDwfpkOMrHjLA48xlHa7DLKxntamIuYkTo1ZPyySgL7mT7C+Buq1QQfoQl63dDQ==",
+  "time": "2026-12-22T03:06:39.895368+00:00"
+ }
+}

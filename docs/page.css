@@ -1,0 +1,70 @@
+:root {
+  color-scheme: light dark;
+  --page: light-dark(#f6f7f5, #151816);
+  --card: light-dark(#ffffff, #1d211f);
+  --ink: light-dark(#1b211e, #e8ece9);
+  --quiet: light-dark(#5b665f, #9faaa3);
+  --line: light-dark(#dbe0dc, #343b37);
+  --accent: light-dark(#17614a, #63c5a0);
+  --on-accent: light-dark(#ffffff, #0d1f18);
+  --bad: light-dark(#a32c1f, #f09a8c);
+  --wait: light-dark(#7a5200, #ecc06a);
+  font: 17px/1.55 system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 1008px; padding: 0 1.25rem 5rem; background: var(--page); color: var(--ink); }
+h1, h2, h3 { line-height: 1.2; text-wrap: balance; }
+h1 { font-size: 2.6rem; letter-spacing: -0.02em; margin: 0; }
+h2 { font-size: 1.6rem; letter-spacing: -0.01em; margin: 0 0 0.75rem; }
+h3 { font-size: 1.05rem; margin: 0 0 0.4rem; }
+p { max-width: 66ch; margin: 0.6rem 0; }
+a { color: var(--accent); text-underline-offset: 3px; }
+code, textarea { font: 0.88em/1.5 ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+.top { padding: 4.5rem 0 1rem; }
+.say { font-size: 1.3rem; line-height: 1.45; max-width: 46ch; margin: 1rem 0 1.5rem; }
+.go { display: inline-block; padding: 0.55rem 1.1rem; border-radius: 6px; background: var(--accent); color: var(--on-accent); font-weight: 600; text-decoration: none; }
+section { padding-top: 3.5rem; }
+.note, figcaption { color: var(--quiet); font-size: 0.94rem; }
+
+.run { list-style: none; padding: 0; margin: 1.25rem 0 0; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+.run li { display: grid; grid-template-columns: 1fr 1fr; gap: 0.25rem 2rem; padding: 0.8rem 1.1rem; }
+.run li + li { border-top: 1px solid var(--line); }
+.run strong, .run code, .run q { display: block; }
+.run code, .run q { color: var(--quiet); font-size: 0.86rem; }
+.run .person { background: var(--page); }
+b.good { color: var(--accent); } b.bad { color: var(--bad); } b.wait { color: var(--wait); }
+.run li > div:last-child { padding-left: 5rem; }
+.run li b { float: left; margin-left: -5rem; }
+
+button { font: inherit; font-size: 0.95rem; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 0.4rem 0.8rem; cursor: pointer; }
+button:hover { border-color: var(--quiet); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tries { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.25rem 0 0.75rem; }
+#verdict { max-width: none; padding: 0.7rem 1rem; border: 1px solid currentColor; border-radius: 6px; font-weight: 600; min-height: 4.4rem; display: flex; align-items: center; }
+#verdict.ok { color: var(--accent); } #verdict.broken { color: var(--bad); }
+.bench { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 1.25rem; }
+#entries { list-style: none; margin: 0; padding: 0; }
+#entries button { display: grid; grid-template-columns: 2rem 1fr auto; gap: 0.5rem; width: 100%; padding: 0.3rem 0.6rem; border-color: transparent; background: none; text-align: left; }
+#entries button:hover { background: var(--card); }
+#entries button[aria-pressed="true"] { background: var(--card); border-color: var(--line); }
+#entries .bad { color: var(--bad); font-weight: 600; }
+.seq { color: var(--quiet); font-variant-numeric: tabular-nums; }
+label { font-size: 0.92rem; color: var(--quiet); }
+textarea { display: block; width: 100%; margin-top: 0.4rem; padding: 0.75rem; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 6px; resize: vertical; overflow-wrap: anywhere; }
+
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 0.6rem 1.25rem 0.6rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--quiet); font-size: 0.92rem; font-weight: 600; }
+td:last-child { font-weight: 600; } td:nth-child(n + 2) { white-space: nowrap; }
+.found { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem; margin-top: 1.25rem; }
+.found p { font-size: 0.97rem; }
+figure { margin: 1.25rem 0 2.25rem; }
+img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+figcaption { margin-top: 0.6rem; }
+
+@media (max-width: 760px) {
+  .top { padding-top: 2.5rem; }
+  .run li, .bench, .found { grid-template-columns: minmax(0, 1fr); }
+  .found { gap: 1.25rem; }
+}
